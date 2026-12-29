@@ -571,13 +571,52 @@
       <button class="filter-btn" type="button" data-filter="sql" aria-pressed="false">SQL</button>
       <button class="filter-btn" type="button" data-filter="python" aria-pressed="false">Python</button>
       <button class="filter-btn" type="button" data-filter="ecommerce" aria-pressed="false">E-commerce</button>
-      <span class="filter-count" id="filterCount" aria-live="polite">Showing 4 of 4</span>
+      <button class="filter-btn" type="button" data-filter="logistics" aria-pressed="false">Logistics</button>
+      <span class="filter-count" id="filterCount" aria-live="polite">Showing 5 of 5</span>
     </div>
 
     <div class="project-list" id="projectList">
 
-      <article class="project" data-tags="powerbi sql python ecommerce">
+      <article class="project" data-tags="powerbi sql python ecommerce logistics">
         <div class="project-idx" aria-hidden="true">No. 1</div>
+        <div>
+          <div class="project-tags">
+            <span class="tag synthetic">Real public data</span>
+            <span class="tag">Logistics &amp; delivery</span>
+            <span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Power BI / DAX</span>
+          </div>
+          <h3>Shipping &amp; Delivery Performance</h3>
+          <p class="q">&ldquo;Why do orders arrive late &mdash; seller handling, carrier transit, or the promise itself?&rdquo;</p>
+          <p class="desc">
+            A delivery-performance case study on real historical marketplace data:
+            the Brazilian E-Commerce Public Dataset by Olist (Kaggle, CC BY-NC-SA 4.0),
+            96,470 delivered orders from 2016&ndash;2018. SQL and Python decompose delivery
+            time into seller handling versus carrier transit, with a modelled star schema
+            and a Power BI dashboard of 46 DAX measures. The answer: lateness lives in
+            carrier transit, not seller handling &mdash; and late orders carry far worse
+            customer reviews.
+          </p>
+          <div class="project-links">
+            <a class="plink" href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.6"/><circle cx="6" cy="18" r="2.6"/><circle cx="18" cy="8" r="2.6"/><path d="M6 8.6v6.8M18 10.6c0 4-4.5 3.4-8 4.6"/></svg>
+              Dataset
+            </a>
+          </div>
+        </div>
+        <div class="metrics">
+          <h4>Key findings</h4>
+          <div class="metric"><span class="m-label">Delivered orders</span><span class="m-value">96,470</span></div>
+          <div class="metric"><span class="m-label">Late deliveries</span><span class="m-value">6.77%</span></div>
+          <div class="metric"><span class="m-label">Median delivery time</span><span class="m-value">10.22 days</span></div>
+          <div class="metric"><span class="m-label">Excess delay from transit</span><span class="m-value">82.33%</span></div>
+          <div class="metric"><span class="m-label">Review: late vs on-time</span><span class="m-value">2.27 <span class="down">vs</span> 4.29</span></div>
+          <div class="metric"><span class="m-label">Worst big route</span><span class="m-value">SP&rarr;RJ 14.12% late</span></div>
+          <div class="metric"><span class="m-label">DAX measures</span><span class="m-value">46</span></div>
+        </div>
+      </article>
+
+      <article class="project" data-tags="powerbi sql python ecommerce">
+        <div class="project-idx" aria-hidden="true">No. 2</div>
         <div>
           <div class="project-tags">
             <span class="tag synthetic">Synthetic data</span>
@@ -615,7 +654,7 @@
       </article>
 
       <article class="project" data-tags="powerbi sql python">
-        <div class="project-idx" aria-hidden="true">No. 2</div>
+        <div class="project-idx" aria-hidden="true">No. 3</div>
         <div>
           <div class="project-tags">
             <span class="tag synthetic">Synthetic data</span>
@@ -652,7 +691,7 @@
       </article>
 
       <article class="project" data-tags="python sql">
-        <div class="project-idx" aria-hidden="true">No. 3</div>
+        <div class="project-idx" aria-hidden="true">No. 4</div>
         <div>
           <div class="project-tags">
             <span class="tag">Telecom</span>
@@ -683,7 +722,7 @@
       </article>
 
       <article class="project" data-tags="python sql powerbi ecommerce">
-        <div class="project-idx" aria-hidden="true">No. 4</div>
+        <div class="project-idx" aria-hidden="true">No. 5</div>
         <div>
           <div class="project-tags">
             <span class="tag">Customer analytics</span>
